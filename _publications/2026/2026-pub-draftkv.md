@@ -10,8 +10,8 @@ abstract: >-
 
 cover:          /assets/images/covers/draftkv.png
 authors:
-  - Xiaoling Zhou*
-  - Haopeng Li*
+  - Xiaoling Zhou
+  - Haopeng Li
   - Yufa Zhou
   - Rui Ding
   - Yu Li
