@@ -8,9 +8,10 @@ pub_date:       "2026"
 abstract: >-
   We present DraftKV, a training-free framework that keeps interactive video world models consistent on revisits by retrieving historical KV caches with geometric grounding and query-conditioned relevance, and streams them from CPU with tile-wise attention that overlaps transfer and compute, giving 3.27× speedup and 42.2% lower peak GPU memory.
 
+cover:          /assets/images/covers/draftkv.png
 authors:
-  - Xiaoling Zhou
-  - Haopeng Li
+  - Xiaoling Zhou*
+  - Haopeng Li*
   - Yufa Zhou
   - Rui Ding
   - Yu Li
@@ -29,4 +30,5 @@ bib: |
 
 links:
   Paper: https://arxiv.org/abs/2611.31944
+  Code: https://github.com/aim-uofa/DraftKV
 ---
