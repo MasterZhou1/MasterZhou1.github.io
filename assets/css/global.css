@@ -9,7 +9,18 @@ body {
 }
 
 a {
+    color: #2f5b78;
     transition: color 0.15s ease;
+}
+
+a:hover,
+a:focus {
+    color: #1c3b50;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: #2f5b78;
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -78,7 +89,7 @@ h1, h2, h3, h4, h5, h6,
     padding: 0.15rem 0.22rem;
     display: inline-flex;
     align-items: center;
-    color: #007bff;
+    color: #3d4852;
     text-decoration: none !important;
     box-shadow: none !important;
     border: none;
@@ -86,7 +97,7 @@ h1, h2, h3, h4, h5, h6,
 }
 .profile-social a:hover,
 .profile-social a:focus-visible {
-    color: #0056b3;
+    color: #1c3b50;
 }
 
 .navbar {
@@ -438,7 +449,7 @@ div.lazy {
 }
 
 .copy-bibtex-btn {
-    background-color: #007bff;
+    background-color: #2f5b78;
     color: white;
     border: none;
     padding: 6px 12px;
@@ -449,7 +460,7 @@ div.lazy {
 }
 
 .copy-bibtex-btn:hover {
-    background-color: #0056b3;
+    background-color: #1c3b50;
 }
 
 .copy-success {

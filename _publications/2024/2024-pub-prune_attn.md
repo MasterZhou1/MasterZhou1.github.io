@@ -9,7 +9,7 @@ pub:            "ICLR"
 pub_date:       "2025"
 
 abstract: >-
-  We introduce a novel LLM weight pruning method that directly optimizes for approximating the non-linear attention matrix—with theoretical convergence guarantees—effectively reducing computational costs while maintaining model performance.
+  We introduce a novel LLM weight pruning method that directly optimizes for approximating the non-linear attention matrix with theoretical convergence guarantees, effectively reducing computational costs while maintaining model performance.
 cover:          /assets/images/covers/attn_prune.jpg
 authors:
   - Yingyu Liang@

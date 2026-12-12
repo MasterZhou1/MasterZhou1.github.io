@@ -29,10 +29,10 @@ openreview: ~Yufa_Zhou1
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a CS PhD student at Duke University, advised by Prof. <a href="https://anruzhang.github.io/index.html">Anru Zhang</a>.
+    I am a CS PhD student at Duke University, advised by Prof. <a href="https://anruzhang.github.io/index.html">Anru Zhang</a>. Previously, I interned at ByteDance Seed.
   </p>
   <p>
-    I study the <strong>science of LLMs</strong>: how they learn, fail, and generalize. I build agents that accelerate this understanding, currently doing <strong>autoresearch on post-training</strong> at ByteDance Seed.
+    I study the <strong>science of AI</strong>: how models learn, fail, and generalize. I build <strong>autoresearch</strong> systems to <strong>scale scientific discovery</strong>.
   </p>
   <p>
     I also run <a href="https://nonlinearity.net/" target="_blank" rel="noopener">Nonlinearity</a>, an independent research effort on self-influencing systems.
@@ -79,7 +79,7 @@ experience:
 - name: ByteDance Seed, San Jose, CA
   logo: /assets/images/badges/bytedance-color.png
   position: Research Scientist Intern
-  date: Jun. 2026 – Present
+  date: Jun. 2026 – Dec. 2026
 
 # awards:
 # - name: Award Name 2

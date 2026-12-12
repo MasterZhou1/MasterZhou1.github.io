@@ -9,7 +9,7 @@ pub:            "AISTATS"
 pub_date:       "2025"
 
 abstract: >-
-  We demonstrate that a looped 23-layer ReLU-MLP can function as a universal programmable computer—revealing that simple neural network modules possess greater expressive power than previously thought and can perform complex tasks without relying on advanced architectures like Transformers.
+  We demonstrate that a looped 23-layer ReLU-MLP can function as a universal programmable computer, revealing that simple neural network modules possess greater expressive power than previously thought and can perform complex tasks without relying on advanced architectures like Transformers.
 cover:          /assets/images/covers/loop_nn.png
 authors:
   - Yingyu Liang@
