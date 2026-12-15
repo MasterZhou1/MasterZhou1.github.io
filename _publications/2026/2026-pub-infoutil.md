@@ -30,4 +30,5 @@ bib: |
 
 links:
   Paper: https://arxiv.org/abs/2601.21296
+  Code: https://github.com/gszfwsb/InfoUtil
 ---
