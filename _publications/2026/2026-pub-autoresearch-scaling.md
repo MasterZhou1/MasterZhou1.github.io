@@ -35,5 +35,4 @@ links:
   Paper: https://nonlinearity.net/autoresearch-scaling/paper.pdf
   Code: https://github.com/MasterZhou1/autoresearch-scaling
   Dataset: https://huggingface.co/datasets/MasterZhou/autoresearch-scaling
-  Trajectories: https://nonlinearity.net/autoresearch-scaling/trajectories/index.html
 ---
