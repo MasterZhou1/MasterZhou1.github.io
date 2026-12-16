@@ -6,7 +6,7 @@ pub:            "Nonlinearity Technical Report"
 pub_date:       "2026"
 
 abstract: >-
-  Across 1,400+ controlled runs and 32 public benchmarks, we show that autonomous research agents obey predictable scaling laws along depth (cumulative generated tokens collapse single sessions and refreshes onto one power law), reach (stalls factor into session, idea, and execution floors cleared by refreshes, out-of-session review, and stronger tools or models), and width (independent parallel runs hit a hard edge closing as 1/N, which sharing teams cross).
+  We show that autoresearch agents obey predictable scaling laws in depth, reach, and width: cumulative generated tokens collapse single sessions and refreshes onto one power law, stalls factor into clearable session, idea, and execution floors, and independent parallel runs hit a 1/N edge that sharing teams cross.
 
 cover:          /assets/images/covers/autoresearch-scaling.png
 authors:

@@ -6,7 +6,7 @@ pub:            "arXiv"
 pub_date:       "2026"
 
 abstract: >-
-  We show that RLVR and on-policy distillation updates compose nonlinearly with a moving recipient checkpoint: direct addition helps early checkpoints but degrades mature ones, where zero-cost weight averaging outperforms same-size peer distillation by up to 7.9 points because distillation forfeits recipient-only capabilities that averaging preserves.
+  We show that RLVR and on-policy distillation updates compose nonlinearly with a moving recipient checkpoint: direct addition helps early checkpoints but degrades mature ones, where zero-cost weight averaging outperforms same-size peer distillation because distillation forfeits recipient-only capabilities that averaging preserves.
 
 cover:          /assets/images/covers/posttrain-arithmetic.png
 authors:
